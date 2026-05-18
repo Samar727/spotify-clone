@@ -1,0 +1,443 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.container {
+    display: flex;
+    background-color: black;
+    color: white;
+}
+
+.logo {
+    width: 110px;
+}
+
+
+.left {
+    width: 25vw;
+    padding: 5px;
+}
+
+.right {
+    width: 75vw;
+
+    border-radius: 7px;
+    background-color: #121212;
+    margin: 16px 0px;
+    position: relative;
+
+}
+
+.home {
+    background-color: #121212;
+    border-radius: 7px;
+    margin: 5px;
+    padding: 10px
+}
+
+.home ul li {
+    list-style: none;
+    width: 15px;
+    display: flex;
+    gap: 15px;
+    padding-top: 14px;
+    font-weight: bold;
+
+
+}
+
+.hambunar {
+    display: none;
+}
+
+.hambunarcont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+
+.close {
+    display: none;
+
+}
+
+.libary {
+    min-height: 75vh;
+    position: relative;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 7px;
+    background-color: #121212;
+}
+
+.heading {
+
+
+    display: flex;
+    gap: 15px;
+    padding-top: 14px;
+    font-weight: bold;
+    align-items: center;
+    padding: 23px 14px;
+    font-size: 13px;
+
+
+
+}
+
+.heading img {
+    width: 30px;
+}
+
+.footer {
+    display: flex;
+    gap: 10px;
+    font-size: 10px;
+    position: absolute;
+    bottom: 10px;
+    padding: 10px 0;
+
+
+
+}
+
+.footer a {
+    color: grey;
+
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(34, 34, 34);
+    border-radius: 6px;
+}
+
+
+
+.button>* {
+    margin: 0 12px;
+}
+
+.signbtn {
+    background-color: rgba(34, 34, 34);
+    color: rgb(161, 151, 151);
+    font-weight: bold;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px
+}
+
+.signbtn:hover {
+    font-size: 18px;
+    color: white;
+
+}
+
+
+.loginbtn {
+    background-color: white;
+    border-radius: 27px;
+    color: #121212;
+    /* font-weight: bold; */
+    padding: 10px;
+    cursor: pointer;
+
+
+}
+
+.loginbtn:hover {
+    /* width: 80px; */
+    /* font-size:medium; */
+    font-weight: bolder;
+    padding: 10px 14px;
+
+
+
+}
+
+.header>* {
+    padding: 17px;
+}
+
+.spotifyplaylist {
+    padding: 16px;
+}
+
+.cardcontainer {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 30px;
+
+    max-height: 70vh;
+    overflow-y: auto;
+
+
+}
+
+.card {
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #272626;
+
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.card>* {
+    padding-top: 10px;
+}
+
+.play {
+
+
+    background-color: #1fdf64;
+    border-radius: 50%;
+    position: absolute;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 260px;
+    right: 20px;
+
+
+    opacity: 0;
+
+
+}
+
+.hover:hover {
+    .play {
+        opacity: 2;
+        top: 160px;
+        cursor: pointer;
+        transition-duration: 800ms;
+
+    }
+
+
+}
+
+::-webkit-scrollbar{
+    width: 12px;
+
+    height: 12px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #333333;
+    border-radius: 6px;
+}
+::-webkit-scrollbar-track{
+    background-color: #222;
+}
+
+
+.playbar {
+    position: fixed;
+    bottom: 30px;
+    width: 70vw;
+    background-color: rgb(35, 37, 39);
+    padding: 12px;
+    /* justify-content: center; */
+    min-height: 50px;
+    border-radius: 12px;
+
+}
+
+.songbutton img {
+    height: 35px;
+    cursor: pointer;
+    user-select: none;
+
+}
+
+.songbutton {
+    display: flex;
+    justify-content: center;
+}
+
+.songlist {
+    height: 344px;
+    overflow: auto;
+    margin-bottom: 44px;
+}
+
+.songlist ul {
+    padding: 0 12px;
+
+
+
+}
+.songname{
+    width: 80px;
+    overflow-x: hidden;
+}
+.songlist ul li {
+    list-style-type: decimal;
+    justify-content: space-between;
+    display: flex;
+    gap: 12px;
+    padding: 12px 0;
+    cursor: pointer;
+    border: 2px solid white;
+    margin: 12px 0;
+    padding: 13px;
+    border-radius: 5px;
+
+}
+
+.playnow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.songlist .info {
+    font-size: 14px;
+    width: 364px;
+}
+
+.playnow span {
+    font-size: 13px;
+    width: 34px;
+    padding: 0 12px;
+
+}
+
+.playnow img {
+    width: 24px;
+
+}
+
+.seekbar {
+    height: 7px;
+    width: 96%;
+    background-color: white;
+    position: absolute;
+    bottom: 5px;
+    border-radius: 10px;
+    margin: 6px;
+    cursor: pointer;
+}
+
+.circle {
+    width: 13px;
+    border-radius: 30px;
+    background-color: aliceblue;
+    position: relative;
+    bottom: 4px;
+    height: 13px;
+    cursor: pointer;
+    transition: left 0.5s;
+    left: 0%;
+
+
+
+}
+
+.songinfo,
+.songtime {
+    padding: 0 12px;
+    user-select: none;
+
+}
+
+.songinfo {
+    width: 150px;
+    height: 50px;
+    overflow-y: hidden;
+}
+
+.songvol {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.volume {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.abovebar {
+    display: flex;
+    justify-content: space-between;
+    /* border: 2px solid red; */
+    /* padd
+    ing-bottom: 7px; */
+}
+
+.range input {
+    cursor: pointer;
+
+}
+
+
+
+@media (max-width: 1100px) {
+    .left {
+        position: absolute;
+        left: -130%;
+        transition: all .4s;
+        z-index: 1;
+        width: 370px;
+        background-color: black;
+        /* padding: 0; */
+
+
+    }
+
+    .left .close {
+        position: absolute;
+        display: block;
+        right: 32px;
+        top: 25px;
+        width: 29px;
+        cursor: pointer;
+
+    }
+
+    .right {
+        width: 100vw;
+        margin: 0;
+    }
+
+    .playbar {
+        width: calc(100vw - 60px);
+    }
+
+    .seekbar {
+        width: calc(100vw - 60px);
+    }
+
+    .hambunar {
+        display: block;
+        height: 30px;
+        cursor: pointer;
+    }
+
+    .cardcontainer {
+        justify-content: center;
+    }
+
+}
